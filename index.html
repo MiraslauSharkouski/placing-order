@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loremipsum</title>
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header_content">
+            <div class="logo_block">
+                <a href="/">
+                    <img src="./assets/images/svg/logo.svg" alt="logo">
+                </a>
+            </div>
+            <div class="nav_links_block">
+                <div class="burger-menu" id="burgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <nav class="nav_links" id="navLinks">
+                    <ul class="link">
+                        <li>Бизнес</li>
+                    </ul>
+                    <ul class="link">
+                        <li>О нас</li>
+                    </ul>
+                    <ul class="link">
+                        <li>Цены</li>
+                    </ul>
+                    <ul class="link">
+                        <li>Оформить заказ</li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="main-section">
+            <div class="main-container">
+                <div class="main-block">
+                    <div class="h1-block">
+                        <h1 class="title"><span>Lorem ipsum</span> dolor sit amet
+                            consectetur <span>adipiscing</span></h1>
+                    </div>
+                    <div class="h1_description">
+                        <div class="h1_subtitle-block">
+                            <p>At vero eos et accusamus et iusto odio dignissimos ducimus!</p>
+                        </div>
+                        <nav>
+                            <ul>
+                                <li>- Totam rem aperiam eaque ipsa</li>
+                            </ul>
+                            <ul>
+                                <li>- Sit voluptatem accusantium doloremque laudantium</li>
+                            </ul>
+                            <ul>
+                                <li>- Sed ut perspiciatis, unde omnis iste natus error</li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="buttons">
+                        <button class="btn order">заказать</button>
+                        <button class="btn more_details">подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="place_order-section">
+            <!-- <img class="bg-place-order" src="./assets/images/bg/bg-place-order.jpg" alt="bg-place-order"> -->
+            <div class="place_order-block">
+                <div class="h2-block">
+                    <h2 class="title">Оформление <span>Заказа</span></h2>
+                </div>
+                <div class="h2_description-block">
+                    <p class="h2_description">Перед заполнением формы ознакомьтесь с нашей схемой работы!</p>
+                </div>
+                <div class="work-scheme">
+                    <div class="step">
+                        <div class="icon_step_block">
+                            <img src="./assets/images/svg/icons/search.svg" alt="search">
+                        </div>
+                        <div class="h3_title-block">
+                            <h3 class="h3_title">Lorem ipsum dolor sit amet</h3>
+                        </div>
+                        <hr class="adaptive_gorizontal_line">
+                    </div>
+                    <div class="step">
+                        <div class="icon_step_block">
+                            <img src="./assets/images/svg/icons/percent.svg" alt="percent">
+                        </div>
+                        <div class="h3_title-block">
+                            <h3 class="h3_title">Сonsecteturadipiscing elit</h3>
+                        </div>
+                        <hr class="adaptive_gorizontal_line">
+                    </div>
+                    <div class="step">
+                        <div class="icon_step_block">
+                            <img src="./assets/images/svg/icons/file.svg" alt="file">
+                        </div>
+                        <div class="h3_title-block">
+                            <h3 class="h3_title">Sed do eiusmod tempor</h3>
+                        </div>
+                        <hr class="adaptive_gorizontal_line">
+                    </div>
+                    <div class="step">
+                        <div class="icon_step_block">
+                            <img src="./assets/images/svg/icons/message.svg" alt="message">
+                        </div>
+                        <div class="h3_title-block">
+                            <h3 class="h3_title">Esse cillum dolore
+                                eu fugiat</h3>
+                        </div>
+                        <hr class="adaptive_gorizontal_line">
+                    </div>
+                    <div class="step">
+                        <div class="icon_step_block">
+                            <img src="./assets/images/svg/icons/money.svg" alt="money">
+                        </div>
+                        <div class="h3_title-block">
+                            <h3 class="h3_title">Excepteur sint occaecat cupidatat non proident</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-container">
+                    <form>
+                        <div class="form-container">
+                            <div class="form-block">
+                                <div class="form-group">
+                                    <label for="system-type"></label>
+                                    <select id="system-type" name="system-type">
+                                        <option value="">Выберите тип системы</option>
+                                        <option value="1">Sed ut perspiciatis</option>
+                                        <option value="2">Nemo enim ipsam</option>
+                                        <option value="3">Et harum quidem</option>
+                                        <option value="4">Temporibus autem</option>
+                                        <option value="5">Itaque earum rerum</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email"></label>
+                                    <input type="email" id="email" name="email" placeholder="Ваш e-mail">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="name"></label>
+                                    <input type="text" id="name" name="name" placeholder="Ваше имя">
+                                </div>
+                            </div>
+                            <div class="form-block">
+                                <div class="slider-block">
+                                    <label for="percent_range"></label>
+                                    <div class="range-container">
+                                        <div class="title_range_value-block">
+                                            <div class="title_range">Sed ut perspiciatis, unde omnis iste natus</div>
+                                            <div class="range_value"><span id="percent_display">0</span>%</div>
+                                        </div>
+                                        <input type="range" id="percent_range" name="percent_range" min="0" max="100"
+                                            value="0">
+                                    </div>
+                                </div>
+                                <div class="form-group file-upload-wrapper">
+                                    <label class="file-upload" for="file-input">
+                                        <img src="./assets/images/svg/icons/attach_file.svg" alt="attach_file">
+                                        ПРИКРЕПИТЬ ФАЙЛ
+                                        <input type="file" name="file" id="file-input">
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="submit-wrapper">
+                            <button type="submit" class="submit-btn">ОТПРАВИТЬ</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer_content">
+            <div class="rules">
+                <p>
+                    © 2018 «LoremIpsum.net» Все права защищены.</p>
+            </div>
+            <div class="wallets">
+                <div class="wallet">
+                    <img src="./assets/images/svg/icons/wallets/qiwi.svg" alt="qiwi">
+                    <p>Qiwi wallet</p>
+                </div>
+                <div class="wallet">
+                    <img src="./assets/images/svg/icons/wallets/yandex_money.svg" alt="yandex_money">
+                    <p>Yandex Money</p>
+                </div>
+                <div class="wallet">
+                    <img src="./assets/images/svg/icons/wallets/web_money.svg" alt="web_money">
+                    <p>Web Money</p>
+                </div>
+            </div>
+            <div class="contacts">
+                <a class="contact" href="">
+                    <img src="./assets/images/svg/icons/contacts/email.svg" alt=""> info@ipsum228.com
+                </a>
+                <a class="contact" href="">
+                    <img src="./assets/images/svg/icons/contacts/vk.svg" alt=""> Мы вконтакте
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('#system-type').select2({
+                placeholder: 'Выберите тип системы',
+                allowClear: true,
+                minimumResultsForSearch: Infinity,
+                dropdownPosition: 'auto'
+            });
+
+            $('#percent_range').on('input', function () {
+                $('#percent_display').text($(this).val());
+            });
+        });
+    </script>
+</body>
+
+</html>
